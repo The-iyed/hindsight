@@ -253,6 +253,8 @@ def start_server(
         ```python
         from hindsight import start_server, Client
 
+import utils.transport
+import utils.session
         server = start_server(
             db_url="pg0",
             llm_provider="groq",
