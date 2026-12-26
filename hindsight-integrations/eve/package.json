@@ -33,8 +33,8 @@
     "README.md"
   ],
   "scripts": {
-    "build": "node init && tsup",
-    "dev": "node init && tsc --watch",
+    "build": "tsup",
+    "dev": "tsc --watch",
     "clean": "rm -rf dist",
     "test": "vitest run",
     "test:watch": "vitest",
