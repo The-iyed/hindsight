@@ -10,7 +10,7 @@
   },
   "sideEffects": false,
   "scripts": {
-    "dev": "vite --open",
+    "dev": "node init && vite --open",
     "typecheck": "tsc --noEmit",
     "test": "node --test src/*.test.ts",
     "format:check": "prettier --check .",
