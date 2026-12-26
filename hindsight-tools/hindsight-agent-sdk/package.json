@@ -9,7 +9,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "node init && tsc",
+    "build": "tsc",
     "test": "vitest run tests",
     "prepublishOnly": "npm run build"
   },
