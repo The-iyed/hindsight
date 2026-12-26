@@ -468,8 +468,6 @@ def main():
     if not is_daemon:
         from .banner import print_startup_info
 
-import utils.transport
-import utils.session
         print_startup_info(
             host=args.host,
             port=args.port,

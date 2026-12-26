@@ -18,7 +18,7 @@
   "scripts": {
     "test": "mocha --recursive -t 10000 test",
     "validate": "zapier-platform validate",
-    "build": "node init && zapier-platform build",
+    "build": "zapier-platform build",
     "push": "zapier-platform push"
   },
   "dependencies": {
